@@ -1,4 +1,4 @@
-# Hi, I'm Raghuraj Kapase 👋
+# Hi, I'm Raghav Kapase 👋
 
 Electronics & Telecommunication undergraduate (B.Tech, 2027) specializing in **Embedded Systems, IoT and VLSI**. I build reliable, connected edge devices and enjoy working close to the hardware.
 
